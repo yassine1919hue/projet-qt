@@ -1,0 +1,827 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1357</width>
+    <height>810</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true"/>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>1361</width>
+      <height>821</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QMainWindow {
+    background-image: url(:/images/Gemini_Generated_Image_5szs165szs165szs.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="ressources.qrc">:/images/Gemini_Generated_Image_5szs165szs165szs_cleanup.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_2">
+    <property name="geometry">
+     <rect>
+      <x>90</x>
+      <y>50</y>
+      <width>181</width>
+      <height>601</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">/* Panneaux / Sections - Très transparent + bordure fine comme l'original */
+QLabel {
+    background-color: rgba(255, 255, 255, 28) !important;     /* ultra transparent */
+    border: 1px solid rgba(255, 255, 255, 85) !important;     /* bordure plus douce */
+    border-radius: 12px !important;
+    padding: 14px !important;
+}</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_3">
+    <property name="geometry">
+     <rect>
+      <x>280</x>
+      <y>50</y>
+      <width>601</width>
+      <height>361</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">/* Panneaux / Sections - Très transparent + bordure fine comme l'original */
+QLabel {
+    background-color: rgba(255, 255, 255, 28) !important;     /* ultra transparent */
+    border: 1px solid rgba(255, 255, 255, 85) !important;     /* bordure plus douce */
+    border-radius: 12px !important;
+    padding: 14px !important;
+}</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_4">
+    <property name="geometry">
+     <rect>
+      <x>280</x>
+      <y>420</y>
+      <width>881</width>
+      <height>231</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">/* Panneaux / Sections - Très transparent + bordure fine comme l'original */
+QLabel {
+    background-color: rgba(255, 255, 255, 28) !important;     /* ultra transparent */
+    border: 1px solid rgba(255, 255, 255, 85) !important;     /* bordure plus douce */
+    border-radius: 12px !important;
+    padding: 14px !important;
+}</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_5">
+    <property name="geometry">
+     <rect>
+      <x>890</x>
+      <y>170</y>
+      <width>271</width>
+      <height>241</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">/* Panneaux / Sections - Très transparent + bordure fine comme l'original */
+QLabel {
+    background-color: rgba(255, 255, 255, 28) !important;     /* ultra transparent */
+    border: 1px solid rgba(255, 255, 255, 85) !important;     /* bordure plus douce */
+    border-radius: 12px !important;
+    padding: 14px !important;
+}</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_6">
+    <property name="geometry">
+     <rect>
+      <x>890</x>
+      <y>50</y>
+      <width>271</width>
+      <height>111</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">/* Panneaux / Sections - Très transparent + bordure fine comme l'original */
+QLabel {
+    background-color: rgba(255, 255, 255, 28) !important;     /* ultra transparent */
+    border: 1px solid rgba(255, 255, 255, 85) !important;     /* bordure plus douce */
+    border-radius: 12px !important;
+    padding: 14px !important;
+}</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QWidget" name="verticalLayoutWidget">
+    <property name="geometry">
+     <rect>
+      <x>100</x>
+      <y>80</y>
+      <width>171</width>
+      <height>471</height>
+     </rect>
+    </property>
+    <layout class="QVBoxLayout" name="verticalLayout">
+     <item>
+      <widget class="QPushButton" name="pushButton_4">
+       <property name="styleSheet">
+        <string notr="true">/* Boutons menu latéral - Marron verre foncé comme sur l'image */
+QPushButton {
+    background-color: rgba(140, 95, 45, 235) !important;     /* Marron foncé + transparence */
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 110) !important;
+    border-radius: 8px !important;
+    padding: 10px 16px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    text-align: left !important;
+}
+
+QPushButton:hover {
+    background-color: rgba(160, 110, 55, 245) !important;
+    border: 1px solid rgba(255, 255, 255, 160) !important;
+}
+
+QPushButton:pressed {
+    background-color: rgba(120, 80, 35, 255) !important;
+}</string>
+       </property>
+       <property name="text">
+        <string>          Acceuil </string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="pushButton_2">
+       <property name="styleSheet">
+        <string notr="true">/* Boutons menu latéral - Marron verre foncé comme sur l'image */
+QPushButton {
+    background-color: rgba(140, 95, 45, 235) !important;     /* Marron foncé + transparence */
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 110) !important;
+    border-radius: 8px !important;
+    padding: 10px 16px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    text-align: left !important;
+}
+
+QPushButton:hover {
+    background-color: rgba(160, 110, 55, 245) !important;
+    border: 1px solid rgba(255, 255, 255, 160) !important;
+}
+
+QPushButton:pressed {
+    background-color: rgba(120, 80, 35, 255) !important;
+}</string>
+       </property>
+       <property name="text">
+        <string>    Laboratoires</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="pushButton_5">
+       <property name="styleSheet">
+        <string notr="true">/* Boutons menu latéral - Marron verre foncé comme sur l'image */
+QPushButton {
+    background-color: rgba(140, 95, 45, 235) !important;     /* Marron foncé + transparence */
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 110) !important;
+    border-radius: 8px !important;
+    padding: 10px 16px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    text-align: left !important;
+}
+
+QPushButton:hover {
+    background-color: rgba(160, 110, 55, 245) !important;
+    border: 1px solid rgba(255, 255, 255, 160) !important;
+}
+
+QPushButton:pressed {
+    background-color: rgba(120, 80, 35, 255) !important;
+}</string>
+       </property>
+       <property name="text">
+        <string>     Chercheurs</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="pushButton_3">
+       <property name="styleSheet">
+        <string notr="true">/* Boutons menu latéral - Marron verre foncé comme sur l'image */
+QPushButton {
+    background-color: rgba(140, 95, 45, 235) !important;     /* Marron foncé + transparence */
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 110) !important;
+    border-radius: 8px !important;
+    padding: 10px 16px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    text-align: left !important;
+}
+
+QPushButton:hover {
+    background-color: rgba(160, 110, 55, 245) !important;
+    border: 1px solid rgba(255, 255, 255, 160) !important;
+}
+
+QPushButton:pressed {
+    background-color: rgba(120, 80, 35, 255) !important;
+}</string>
+       </property>
+       <property name="text">
+        <string>    Publications</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="pushButton_6">
+       <property name="styleSheet">
+        <string notr="true">/* Boutons menu latéral - Marron verre foncé comme sur l'image */
+QPushButton {
+    background-color: rgba(140, 95, 45, 235) !important;     /* Marron foncé + transparence */
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 110) !important;
+    border-radius: 8px !important;
+    padding: 10px 16px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    text-align: left !important;
+}
+
+QPushButton:hover {
+    background-color: rgba(160, 110, 55, 245) !important;
+    border: 1px solid rgba(255, 255, 255, 160) !important;
+}
+
+QPushButton:pressed {
+    background-color: rgba(120, 80, 35, 255) !important;
+}</string>
+       </property>
+       <property name="text">
+        <string>      Statistiques </string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </widget>
+   <widget class="QPushButton" name="pushButton_ajouterLAB">
+    <property name="geometry">
+     <rect>
+      <x>300</x>
+      <y>360</y>
+      <width>141</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">/* Boutons menu latéral - Marron verre foncé comme sur l'image */
+QPushButton {
+    background-color: rgba(140, 95, 45, 235) !important;     /* Marron foncé + transparence */
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 110) !important;
+    border-radius: 8px !important;
+    padding: 10px 16px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    text-align: left !important;
+}
+
+QPushButton:hover {
+    background-color: rgba(160, 110, 55, 245) !important;
+    border: 1px solid rgba(255, 255, 255, 160) !important;
+}
+
+QPushButton:pressed {
+    background-color: rgba(120, 80, 35, 255) !important;
+}</string>
+    </property>
+    <property name="text">
+     <string>       Ajouter </string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton_modifierLAB">
+    <property name="geometry">
+     <rect>
+      <x>510</x>
+      <y>360</y>
+      <width>141</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">/* Boutons menu latéral - Marron verre foncé comme sur l'image */
+QPushButton {
+    background-color: rgba(140, 95, 45, 235) !important;     /* Marron foncé + transparence */
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 110) !important;
+    border-radius: 8px !important;
+    padding: 10px 16px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    text-align: left !important;
+}
+
+QPushButton:hover {
+    background-color: rgba(160, 110, 55, 245) !important;
+    border: 1px solid rgba(255, 255, 255, 160) !important;
+}
+
+QPushButton:pressed {
+    background-color: rgba(120, 80, 35, 255) !important;
+}</string>
+    </property>
+    <property name="text">
+     <string>     Modifier</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton_supprimerLAB">
+    <property name="geometry">
+     <rect>
+      <x>730</x>
+      <y>360</y>
+      <width>141</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">/* Boutons menu latéral - Marron verre foncé comme sur l'image */
+QPushButton {
+    background-color: rgba(140, 95, 45, 235) !important;     /* Marron foncé + transparence */
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 110) !important;
+    border-radius: 8px !important;
+    padding: 10px 16px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    text-align: left !important;
+}
+
+QPushButton:hover {
+    background-color: rgba(160, 110, 55, 245) !important;
+    border: 1px solid rgba(255, 255, 255, 160) !important;
+}
+
+QPushButton:pressed {
+    background-color: rgba(120, 80, 35, 255) !important;
+}</string>
+    </property>
+    <property name="text">
+     <string>     Supprimer</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_7">
+    <property name="geometry">
+     <rect>
+      <x>290</x>
+      <y>80</y>
+      <width>101</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">/* ================== LABELS DU FORMULAIRE (texte blanc propre) ================== */
+QLabel {
+    color: #ffffff !important;
+    font-size: 20px !important;        /* Taille bien lisible */
+    font-weight: 500 !important;       /* Légèrement en gras pour plus de clarté */
+    background-color: transparent !important;
+    border: none !important;
+    padding: 4px 2px !important;
+}
+
+/* Si tu veux que le titre principal soit un peu plus grand */
+QLabel#title {
+    color: #ffffff !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+}</string>
+    </property>
+    <property name="text">
+     <string>Nom labo</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_8">
+    <property name="geometry">
+     <rect>
+      <x>280</x>
+      <y>190</y>
+      <width>181</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">/* ================== LABELS DU FORMULAIRE (texte blanc propre) ================== */
+QLabel {
+    color: #ffffff !important;
+    font-size: 20px !important;        /* Taille bien lisible */
+    font-weight: 500 !important;       /* Légèrement en gras pour plus de clarté */
+    background-color: transparent !important;
+    border: none !important;
+    padding: 4px 2px !important;
+}
+
+/* Si tu veux que le titre principal soit un peu plus grand */
+QLabel#title {
+    color: #ffffff !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+}</string>
+    </property>
+    <property name="text">
+     <string>Nombre spécialités</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_9">
+    <property name="geometry">
+     <rect>
+      <x>290</x>
+      <y>120</y>
+      <width>101</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">/* ================== LABELS DU FORMULAIRE (texte blanc propre) ================== */
+QLabel {
+    color: #ffffff !important;
+    font-size: 20px !important;        /* Taille bien lisible */
+    font-weight: 500 !important;       /* Légèrement en gras pour plus de clarté */
+    background-color: transparent !important;
+    border: none !important;
+    padding: 4px 2px !important;
+}
+
+/* Si tu veux que le titre principal soit un peu plus grand */
+QLabel#title {
+    color: #ffffff !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+}</string>
+    </property>
+    <property name="text">
+     <string>Domaine</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_10">
+    <property name="geometry">
+     <rect>
+      <x>280</x>
+      <y>160</y>
+      <width>161</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">/* ================== LABELS DU FORMULAIRE (texte blanc propre) ================== */
+QLabel {
+    color: #ffffff !important;
+    font-size: 20px !important;        /* Taille bien lisible */
+    font-weight: 500 !important;       /* Légèrement en gras pour plus de clarté */
+    background-color: transparent !important;
+    border: none !important;
+    padding: 4px 2px !important;
+}
+
+/* Si tu veux que le titre principal soit un peu plus grand */
+QLabel#title {
+    color: #ffffff !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+}</string>
+    </property>
+    <property name="text">
+     <string>Id Responsable</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_11">
+    <property name="geometry">
+     <rect>
+      <x>280</x>
+      <y>230</y>
+      <width>181</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">/* ================== LABELS DU FORMULAIRE (texte blanc propre) ================== */
+QLabel {
+    color: #ffffff !important;
+    font-size: 20px !important;        /* Taille bien lisible */
+    font-weight: 500 !important;       /* Légèrement en gras pour plus de clarté */
+    background-color: transparent !important;
+    border: none !important;
+    padding: 4px 2px !important;
+}
+
+/* Si tu veux que le titre principal soit un peu plus grand */
+QLabel#title {
+    color: #ffffff !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+}</string>
+    </property>
+    <property name="text">
+     <string>Nombre Chercheurs</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_12">
+    <property name="geometry">
+     <rect>
+      <x>280</x>
+      <y>270</y>
+      <width>181</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">/* ================== LABELS DU FORMULAIRE (texte blanc propre) ================== */
+QLabel {
+    color: #ffffff !important;
+    font-size: 20px !important;        /* Taille bien lisible */
+    font-weight: 500 !important;       /* Légèrement en gras pour plus de clarté */
+    background-color: transparent !important;
+    border: none !important;
+    padding: 4px 2px !important;
+}
+
+/* Si tu veux que le titre principal soit un peu plus grand */
+QLabel#title {
+    color: #ffffff !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+}</string>
+    </property>
+    <property name="text">
+     <string>Date Création</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_13">
+    <property name="geometry">
+     <rect>
+      <x>290</x>
+      <y>310</y>
+      <width>111</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">/* ================== LABELS DU FORMULAIRE (texte blanc propre) ================== */
+QLabel {
+    color: #ffffff !important;
+    font-size: 20px !important;        /* Taille bien lisible */
+    font-weight: 500 !important;       /* Légèrement en gras pour plus de clarté */
+    background-color: transparent !important;
+    border: none !important;
+    padding: 4px 2px !important;
+}
+
+/* Si tu veux que le titre principal soit un peu plus grand */
+QLabel#title {
+    color: #ffffff !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+}</string>
+    </property>
+    <property name="text">
+     <string>Email</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="nomlabo">
+    <property name="geometry">
+     <rect>
+      <x>560</x>
+      <y>80</y>
+      <width>271</width>
+      <height>26</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="lineEdit_IDR">
+    <property name="geometry">
+     <rect>
+      <x>560</x>
+      <y>160</y>
+      <width>271</width>
+      <height>26</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="lineEdit_nbrS">
+    <property name="geometry">
+     <rect>
+      <x>560</x>
+      <y>200</y>
+      <width>271</width>
+      <height>26</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="lineEdit_NBRCH">
+    <property name="geometry">
+     <rect>
+      <x>560</x>
+      <y>240</y>
+      <width>271</width>
+      <height>26</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="lineEdit_email">
+    <property name="geometry">
+     <rect>
+      <x>560</x>
+      <y>310</y>
+      <width>271</width>
+      <height>26</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QDateEdit" name="dateEdit_creation">
+    <property name="geometry">
+     <rect>
+      <x>560</x>
+      <y>280</y>
+      <width>271</width>
+      <height>26</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="comboBoxDomaine">
+    <property name="geometry">
+     <rect>
+      <x>560</x>
+      <y>120</y>
+      <width>271</width>
+      <height>26</height>
+     </rect>
+    </property>
+    <item>
+     <property name="text">
+      <string>Analyse médicale</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Recherche scientifique</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Contrôle qualité</string>
+     </property>
+    </item>
+   </widget>
+   <widget class="QLabel" name="label_14">
+    <property name="geometry">
+     <rect>
+      <x>290</x>
+      <y>430</y>
+      <width>271</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">/* ================== LABELS DU FORMULAIRE (texte blanc propre) ================== */
+QLabel {
+    color: #ffffff !important;
+    font-size: 20px !important;        /* Taille bien lisible */
+    font-weight: 500 !important;       /* Légèrement en gras pour plus de clarté */
+    background-color: transparent !important;
+    border: none !important;
+    padding: 4px 2px !important;
+}
+
+/* Si tu veux que le titre principal soit un peu plus grand */
+QLabel#title {
+    color: #ffffff !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+}</string>
+    </property>
+    <property name="text">
+     <string>Liste des laboratoires</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_15">
+    <property name="geometry">
+     <rect>
+      <x>970</x>
+      <y>80</y>
+      <width>161</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">/* ================== LABELS DU FORMULAIRE (texte blanc propre) ================== */
+QLabel {
+    color: #ffffff !important;
+    font-size: 20px !important;        /* Taille bien lisible */
+    font-weight: 500 !important;       /* Légèrement en gras pour plus de clarté */
+    background-color: transparent !important;
+    border: none !important;
+    padding: 4px 2px !important;
+}
+
+/* Si tu veux que le titre principal soit un peu plus grand */
+QLabel#title {
+    color: #ffffff !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+}</string>
+    </property>
+    <property name="text">
+     <string>Statistique</string>
+    </property>
+   </widget>
+   <widget class="QTableView" name="tableView_lab">
+    <property name="geometry">
+     <rect>
+      <x>300</x>
+      <y>470</y>
+      <width>841</width>
+      <height>171</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">/* ================== TABLEAU - LISTE DES LABORATOIRES ================== */
+QTableWidget, QTableView {
+    background-color: rgba(255, 255, 255, 75) !important;   /* corps très clair transparent */
+    border: 1px solid rgba(255, 255, 255, 100) !important;
+    border-radius: 10px !important;
+    gridline-color: rgba(200, 200, 200, 60) !important;
+    color: #222222 !important;                              /* texte du corps en foncé */
+    font-size: 13px !important;
+    selection-background-color: rgba(180, 135, 65, 180) !important;  /* sélection marron */
+}
+
+QHeaderView::section {
+    background-color: rgba(25, 45, 85, 245) !important;     /* bleu foncé comme original */
+    color: #ffffff !important;
+    font-weight: 600 !important;
+    font-size: 13px !important;
+    padding: 10px 8px !important;
+    border: none !important;
+    border-top-left-radius: 8px !important;
+    border-top-right-radius: 8px !important;
+}
+
+/* Pour que l'en-tête soit bien aligné et propre */
+QHeaderView::section:horizontal {
+    border-bottom: 1px solid rgba(255, 255, 255, 80) !important;
+}</string>
+    </property>
+   </widget>
+  </widget>
+ </widget>
+ <resources>
+  <include location="ressources.qrc"/>
+ </resources>
+ <connections/>
+</ui>
